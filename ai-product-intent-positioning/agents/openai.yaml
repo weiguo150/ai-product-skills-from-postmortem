@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Product Intent Positioning"
+  short_description: "Clarify intent, positioning, and tradeoffs"
+  default_prompt: "Use $ai-product-intent-positioning to clarify this AI product idea: [idea], [target users], [scenario], [business pressure], [current evidence]."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI User Co-Creation Research"
+  short_description: "Run user research that finds real costs"
+  default_prompt: "Use $ai-user-co-creation-research to design research for this AI hypothesis: [target user], [workflow], [expected behavior change], [commitment needed]."

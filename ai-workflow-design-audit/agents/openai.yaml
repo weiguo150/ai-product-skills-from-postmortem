@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Workflow Design Audit"
+  short_description: "Audit AI workflow UX for control and cost"
+  default_prompt: "Use $ai-workflow-design-audit to review this AI workflow: [original workflow], [AI action], [affected roles], [state changes], [launch decision]."

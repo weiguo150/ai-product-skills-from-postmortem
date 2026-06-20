@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Agile Learning Governance"
+  short_description: "Keep fast AI iteration tied to learning"
+  default_prompt: "Use $ai-agile-learning-governance to audit this AI iteration plan: [phase goal], [work list], [signal sources], [deadline pressure], [known debt]."

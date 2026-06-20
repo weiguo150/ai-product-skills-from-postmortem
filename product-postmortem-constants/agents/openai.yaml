@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Postmortem Constants"
+  short_description: "Turn messy product history into reusable lessons"
+  default_prompt: "Use $product-postmortem-constants to write a structural postmortem for: [product], [time range], [outcome], [evidence], [sensitivity constraints]."

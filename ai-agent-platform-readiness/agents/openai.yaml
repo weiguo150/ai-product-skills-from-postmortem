@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Agent Platform Readiness"
+  short_description: "Check foundations before agent promises"
+  default_prompt: "Use $ai-agent-platform-readiness to assess this agent plan: [job], [tools], [data sources], [permissions], [failure impact], [launch decision]."

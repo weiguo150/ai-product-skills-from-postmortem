@@ -1,0 +1,16 @@
+# Local source artifacts and extraction outputs
+*.pdf
+work/
+tmp/
+pdf_extract/
+article_full*.txt
+article_pages.json
+page-*.png
+
+# Local review / machine state
+vs_review/
+.DS_Store
+
+# Python caches
+__pycache__/
+*.pyc

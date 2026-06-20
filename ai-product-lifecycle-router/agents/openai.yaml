@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Product Lifecycle Router"
+  short_description: "Route broad AI product work across skills"
+  default_prompt: "Use $ai-product-lifecycle-router to route this AI product task: [goal], [phase], [known users], [AI capability], [decision needed]."
